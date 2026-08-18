@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T03:29:00Z",
+  "_captured_run_id": "r_9a86d344bb1c4a3d8698d7de56274ab8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote final_data_edited (40 rows, 10 columns).",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

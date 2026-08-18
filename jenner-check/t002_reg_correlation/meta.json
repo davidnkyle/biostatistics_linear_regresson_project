@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_correlation",
+  "source_file": "final_code.sas",
+  "source_blob_sha": "f5da8e69fc76a32d8597ef4c0fa6bef29171c297",
+  "source_commit": "89d0ea9286c68e2fc2bdd56cb73df0b46218ad3d",
+  "notes": "Problem 1 multivariate correlation block: PROC REG (model sbp = female age bmi chol hdl ldl tg) and PROC CORR NOMISS. Same synthetic 40-row dataset as t001, same WHERE ID not in (123) filter and model statement as the source script."
+}
