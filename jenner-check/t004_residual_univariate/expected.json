@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T03:26:00Z",
+  "_captured_run_id": "r_2900c6a4b08e40d09e9025b1964e338b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote final_data_edited (40 rows, 11 columns).",
+    "NOTE: Output dataset modeltst written.",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

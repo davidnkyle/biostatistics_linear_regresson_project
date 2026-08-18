@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_glm_confounding",
+  "source_file": "final_code.sas",
+  "source_blob_sha": "f5da8e69fc76a32d8597ef4c0fa6bef29171c297",
+  "source_commit": "89d0ea9286c68e2fc2bdd56cb73df0b46218ad3d",
+  "notes": "Problem 2 confounding/interaction-of-sex block: two PROC GLM steps with CLASS sex, first sbp = sex tg, then adding the sex*tg interaction term. Same synthetic 40-row dataset as the other bundles; CLASS/MODEL statements unchanged from the source script."
+}

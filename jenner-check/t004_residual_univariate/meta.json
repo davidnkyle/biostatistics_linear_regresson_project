@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_residual_univariate",
+  "source_file": "final_code.sas",
+  "source_blob_sha": "f5da8e69fc76a32d8597ef4c0fa6bef29171c297",
+  "source_commit": "89d0ea9286c68e2fc2bdd56cb73df0b46218ad3d",
+  "notes": "Problem 2 residual analysis block: PROC REG (sbp = tg) with diagnostics plots and an OUTPUT OUT= dataset, then PROC UNIVARIATE NORMAL with HISTOGRAM/NORMAL on the residuals -- the assumption-checking step from the source script. Same synthetic 40-row dataset as the other bundles; model statement and procedure options unchanged."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_final_model",
+  "source_file": "final_code.sas",
+  "source_blob_sha": "f5da8e69fc76a32d8597ef4c0fa6bef29171c297",
+  "source_commit": "89d0ea9286c68e2fc2bdd56cb73df0b46218ad3d",
+  "notes": "Problem 2 final multivariate regression model: PROC GLM, sbp = age bmi tg / solution -- the culminating model of the analysis after the confounding/interaction checks in t005. Same synthetic 40-row dataset as the other bundles; MODEL statement unchanged from the source script."
+}

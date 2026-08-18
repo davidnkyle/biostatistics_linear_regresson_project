@@ -1,0 +1,89 @@
+                                               Confounding Effect of Sex
+
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  F M     
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+                            The GLM Procedure                             
+                         Dependent Variable: sbp                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       786.66586    393.33293      2.55    0.0917
+Error                  37      5707.70914    154.26241                    
+Corrected Total        39      6494.37500                                 
+
+R-Square  Coeff Var   Root MSE    sbp Mean
+--------  ---------  ---------  ----------
+0.121130    8.23214  12.420242  150.875000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sex              1  300.78526    300.78526      1.95    0.1709
+tg               1  485.88060    485.88060      3.15    0.0842
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sex              1    401.76078    401.76078      2.60    0.1151
+tg               1    485.88060    485.88060      3.15    0.0842
+
+                  Parameter Estimates                   
+
+Parameter   Estimate  Standard Error   t Value  Pr > |t|
+---------  ---------  --------------  --------  --------
+Intercept  141.86821         6.59551     21.51    <.0001
+sex M       -6.82355         4.22821     -1.61    0.1151
+tg           0.08603         0.04847      1.77    0.0842
+
+                                               Interaction Effect of Sex
+
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  F M     
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+                            The GLM Procedure                             
+                         Dependent Variable: sbp                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       936.44758    312.14919      2.02    0.1282
+Error                  36      5557.92742    154.38687                    
+Corrected Total        39      6494.37500                                 
+
+R-Square  Coeff Var   Root MSE    sbp Mean
+--------  ---------  ---------  ----------
+0.144194    8.23546  12.425251  150.875000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sex              1  300.78526    300.78526      1.95    0.1713
+tg               1  485.88060    485.88060      3.15    0.0845
+sex:tg           1  149.78172    149.78172      0.97    0.3312
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sex              1     44.32705     44.32705      0.29    0.5954
+tg               1    131.04909    131.04909      0.85    0.3630
+sex:tg           1    149.78172    149.78172      0.97    0.3312
+
+                  Parameter Estimates                   
+
+Parameter   Estimate  Standard Error   t Value  Pr > |t|
+---------  ---------  --------------  --------  --------
+Intercept  138.64457         7.36527     18.82    <.0001
+sex M        8.79231        16.40868      0.54    0.5954
+tg           0.11145         0.05493      2.03    0.0499
+sex M:tg    -0.11517         0.11693     -0.98    0.3312
+

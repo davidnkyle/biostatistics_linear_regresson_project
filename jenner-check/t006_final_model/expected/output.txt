@@ -1,0 +1,41 @@
+                                        Final Regression Model SBP = AGE BMI TG
+
+          The GLM Procedure          
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+                            The GLM Procedure                             
+                         Dependent Variable: sbp                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      4585.06320   1528.35440     28.82    <.0001
+Error                  36      1909.31180     53.03644                    
+Corrected Total        39      6494.37500                                 
+
+R-Square  Coeff Var  Root MSE    sbp Mean
+--------  ---------  --------  ----------
+0.706005    4.82692  7.282612  150.875000
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+age              1  3351.37071   3351.37071     63.19    <.0001
+bmi              1  1144.31581   1144.31581     21.58    <.0001
+tg               1    89.37668     89.37668      1.69    0.2025
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+age              1   2859.17002   2859.17002     53.91    <.0001
+bmi              1   1230.13825   1230.13825     23.19    <.0001
+tg               1     89.37668     89.37668      1.69    0.2025
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  81.76844         9.92783      8.24    <.0001
+age         0.58912         0.08024      7.34    <.0001
+bmi         1.46999         0.30523      4.82    <.0001
+tg          0.03940         0.03035      1.30    0.2025
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptive_stats",
+  "source_file": "final_code.sas",
+  "source_blob_sha": "f5da8e69fc76a32d8597ef4c0fa6bef29171c297",
+  "source_commit": "89d0ea9286c68e2fc2bdd56cb73df0b46218ad3d",
+  "notes": "Problem 1 descriptive statistics block (PROC PRINT, PROC FREQ, PROC MEANS). Original libname mydata pointed at a personal SAS Studio cloud path; replaced with a 40-row synthetic dataset matching the id/sex/age/bmi/sbp/chol/hdl/ldl/tg schema described in the README. PROC logic and options are unchanged from the source script."
+}
